@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+/* Define custom theme values */
+@theme {
+  /* Colors */
+  --color-LP50: #fff0fa;
+  --color-LP100: #ffe3f8;
+  --color-LP200: #ffc6f2;
+  --color-LP300: #ff98e6;
+  --color-LP400: #ff59d2;
+  --color-LP500: #ff28bb;
+  --color-LP600: #fe019a;
+  --color-LP700: #de007c;
+  --color-LP800: #b70065;
+  --color-LP900: #980357;
+  --color-LP950: #5e0030;
+  --color-base1000: #000000;
+  --color-base0: #ffffff;
+  --color-brand-dark: #10000e;
+  --color-card-bg: #1c0f1a;
+
+  /* Gradients (as background utilities) */
+  --gradient-LP1: linear-gradient(90.97deg, #df0087 0%, #f09c00 100%);
+  --gradient-LP2: linear-gradient(94.03deg, #a70065 0%, #ca6300 100%);
+  --gradient-LP3: linear-gradient(90.97deg, #f60496 0%, #f6b605 100%);
+
+  /* Fonts */
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-raleway: "Raleway", sans-serif;
+
+  /* Typography sizes */
+  --text-H1: 62px;
+  --text-H2: 50px;
+  --text-H3: 40px;
+  --text-H4: 32px;
+  --text-H5: 25px;
+  --text-H6: 20px;
+  --text-P: 16px;
+  --text-CTA: 16px;
+  --text-Small: 14px;
+  --text-XS: 12px;
+  --text-D1: 72px;
+}
+
+/* Global styles */
+body {
+  background-color: var(--color-brand-dark);
+  color: var(--color-base0);
+  font-family: var(--font-raleway);
+}
+
+/* Optional utilities for typography (if you want named classes like H1, P, CTA, etc.) */
+.H1 {
+  font-size: var(--text-H1);
+  font-family: var(--font-montserrat);
+  line-height: 74px;
+  font-weight: 700;
+}
+
+.H2 {
+  font-size: var(--text-H2);
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  line-height: 60px;
+}
+
+.H3 {
+  font-size: var(--text-H3);
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  line-height: 52px;
+}
+
+.H4 {
+  font-size: var(--text-H4);
+  font-family: var(--font-montserrat);
+  line-height: 42px;
+  font-weight: 700;
+}
+
+.H5 {
+  font-size: var(--text-H5);
+  font-family: var(--font-montserrat);
+  line-height: 35px;
+  font-weight: 700;
+}
+
+.H6 {
+  font-size: var(--text-H6);
+  font-family: var(--font-montserrat);
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.P {
+  font-size: var(--text-P);
+  font-family: var(--font-raleway);
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.CTA {
+  font-size: var(--text-CTA);
+  font-family: var(--font-raleway);
+  font-weight: 500;
+  line-height: 150%;
+}
+
+.Small {
+  font-size: var(--text-Small);
+  font-family: var(--font-raleway);
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.XS {
+  font-size: var(--text-XS);
+  font-family: var(--font-raleway);
+  font-weight: 300;
+}
+
+.D1 {
+  font-size: var(--text-D1);
+  font-family: var(--font-raleway);
+  line-height: 84px;
+}
